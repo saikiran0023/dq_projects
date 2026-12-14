@@ -1,0 +1,23 @@
+{
+  "_note": "Reference list of bird species for the Cedar Valley count, a subset of the eBird taxonomy. Fields: speciesCode, comName, sciName, category, familyComName.",
+  "species": [
+    {"speciesCode": "cangoo",  "comName": "Canada Goose",        "sciName": "Branta canadensis",   "category": "species", "familyComName": "Ducks, Geese, and Waterfowl"},
+    {"speciesCode": "mallar3", "comName": "Mallard",             "sciName": "Anas platyrhynchos",  "category": "species", "familyComName": "Ducks, Geese, and Waterfowl"},
+    {"speciesCode": "wooduc",  "comName": "Wood Duck",           "sciName": "Aix sponsa",          "category": "species", "familyComName": "Ducks, Geese, and Waterfowl"},
+    {"speciesCode": "cedwax",  "comName": "Cedar Waxwing",       "sciName": "Bombycilla cedrorum", "category": "species", "familyComName": "Waxwings"},
+    {"speciesCode": "annhum",  "comName": "Anna's Hummingbird",  "sciName": "Calypte anna",        "category": "species", "familyComName": "Hummingbirds"},
+    {"speciesCode": "rethaw",  "comName": "Red-tailed Hawk",     "sciName": "Buteo jamaicensis",   "category": "species", "familyComName": "Hawks, Eagles, and Kites"},
+    {"speciesCode": "grbher3", "comName": "Great Blue Heron",    "sciName": "Ardea herodias",      "category": "species", "familyComName": "Herons, Egrets, and Bitterns"},
+    {"speciesCode": "amerob",  "comName": "American Robin",      "sciName": "Turdus migratorius",  "category": "species", "familyComName": "Thrushes and Allies"},
+    {"speciesCode": "grtgra",  "comName": "Great-tailed Grackle","sciName": "Quiscalus mexicanus", "category": "species", "familyComName": "Blackbirds"},
+
+    {"speciesCode": "cacgoo1", "comName": "Cackling Goose",      "sciName": "Branta hutchinsii",   "category": "species", "familyComName": "Ducks, Geese, and Waterfowl"},
+    {"speciesCode": "comgra",  "comName": "Common Grackle",      "sciName": "Quiscalus quiscula",  "category": "species", "familyComName": "Blackbirds"},
+    {"speciesCode": "rufhum",  "comName": "Rufous Hummingbird",  "sciName": "Selasphorus rufus",   "category": "species", "familyComName": "Hummingbirds"},
+    {"speciesCode": "hergul",  "comName": "Herring Gull",        "sciName": "Larus argentatus",    "category": "species", "familyComName": "Gulls, Terns, and Skimmers"},
+    {"speciesCode": "coohaw",  "comName": "Cooper's Hawk",       "sciName": "Astur cooperii",      "category": "species", "familyComName": "Hawks, Eagles, and Kites"},
+
+    {"speciesCode": "gullsp",  "comName": "gull sp.",            "sciName": "Larinae sp.",         "category": "spuh", "familyComName": "Gulls, Terns, and Skimmers"},
+    {"speciesCode": "hawksp",  "comName": "hawk sp.",            "sciName": "Accipitriformes sp.", "category": "spuh", "familyComName": "Hawks, Eagles, and Kites"}
+  ]
+}

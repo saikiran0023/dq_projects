@@ -1,0 +1,20 @@
+{
+  "_note": "Nickname, typo, and common-name variants mapped to canonical species codes. Keys are lowercased.",
+  "aliases": {
+    "canadas": "cangoo",
+    "canada": "cangoo",
+    "canada goose": "cangoo",
+    "canada geese": "cangoo",
+    "canadian goose": "cangoo",
+    "canadian geese": "cangoo",
+    "canda goose": "cangoo",
+    "red-tail": "rethaw",
+    "redtail": "rethaw",
+    "red tailed hawk": "rethaw",
+    "annas hummingbird": "annhum",
+    "anna hummingbird": "annhum",
+    "american robbin": "amerob",
+    "grackle": "grtgra",
+    "grackles": "grtgra"
+  }
+}
